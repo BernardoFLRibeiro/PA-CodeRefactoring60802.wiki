@@ -2,7 +2,7 @@
 
 In this page i will talk about the two main components of the Service. 
 
-![](https://imgur.com/2LXMSR3)
+![](https://i.imgur.com/2LXMSR3.png)
 
 As we can see we have an interface and a java class that implements the interface. 
 
