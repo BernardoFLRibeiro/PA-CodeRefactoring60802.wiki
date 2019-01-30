@@ -1,6 +1,6 @@
 # Service
 
-In this page i will talk about the main component of the Service. 
+In this page I will talk about the main component of the Service. 
 
 ![](https://i.imgur.com/2LXMSR3.png)
 
