@@ -20,6 +20,10 @@ The folder named pt.iscte.pidesco.extensionRefactorTest contains the class that 
 
 The folder named testWorkspace/demo contains the project that is used to test the rename of components. 
 
-The folder named pt.iscte.pidesco.refactor is the main project of this work. It contains three packages
+The folder named pt.iscte.pidesco.refactor is the main project of this work. It contains three packages:
 
 ![](https://i.imgur.com/7eNZOp9.png)
+
+And each packages contains several java classes:
+
+![](https://i.imgur.com/DYEcH2E.png)
