@@ -27,3 +27,5 @@ The folder named pt.iscte.pidesco.refactor is the main project of this work. It 
 And each packages contains several java classes:
 
 ![](https://i.imgur.com/DYEcH2E.png)
+
+In the other pages there is an explanation of the main classes for each part. 
