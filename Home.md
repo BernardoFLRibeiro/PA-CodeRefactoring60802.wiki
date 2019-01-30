@@ -4,8 +4,8 @@ Welcome to the pt.iscte.pidesco.refactor wiki!
 
 
 Contains:
-* [Main Functionality, Rename](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Main-Functionality,-Rename)
-* [One Service,](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Service)
-* [and One ExtensionPoint](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Extension-Point)
+* [Main Functionality, Rename](https://github.com/BernardoFLRibeiro/PA-CodeRefactoring60802/wiki/Main-Functionality,-Rename)
+* [One Service,](https://github.com/BernardoFLRibeiro/PA-CodeRefactoring60802/wiki/Service)
+* [and One ExtensionPoint](https://github.com/BernardoFLRibeiro/PA-CodeRefactoring60802/wiki/Extension-Point)
 
 
